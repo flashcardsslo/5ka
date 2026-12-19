@@ -1,182 +1,230 @@
 [
   {
     "number": 1,
-    "front": "Katera kislina je v kokakoli?",
-    "back": "Fosforjeva kislina",
-    "hint": "Kisline in baze"
+    "front": "1 C atom",
+    "back": "metan",
+    "hint": ""
   },
   {
     "number": 2,
-    "front": "Katera kislina je v citursih?",
-    "back": "Citronska kislina",
-    "hint": "Kisline in baze"
+    "front": "2 C atoma",
+    "back": "etan",
+    "hint": ""
   },
   {
     "number": 3,
-    "front": "Katera kislina je v kisu?",
-    "back": "Ocetna oziroma etanojska kislina",
-    "hint": "Kisline in baze"
+    "front": "3  C atomi",
+    "back": "propan",
+    "hint": ""
   },
   {
     "number": 4,
-    "front": "Katera kislina je v mlečnih izdelkih in v mišičah?",
-    "back": "Mlečna kislina",
-    "hint": "Kisline in baze"
+    "front": "4 C atomi",
+    "back": "butan",
+    "hint": ""
   },
   {
     "number": 5,
-    "front": "Katera kislina je v želodcu?",
-    "back": "Klorovodikova kislina",
-    "hint": "Kisline in baze"
+    "front": "5 C atomov",
+    "back": "pentan",
+    "hint": ""
   },
   {
     "number": 6,
-    "front": "Katera kislina je v akumolatorju?",
-    "back": "Žveplova kislina",
-    "hint": "Kisline in baze"
+    "front": "6 C atomov",
+    "back": "heksan",
+    "hint": ""
   },
   {
     "number": 7,
-    "front": "Katera kislina je v koprivah in mravljah?",
-    "back": "Mravljična oziroma metanojska kislina",
-    "hint": "Kisline in baze"
+    "front": "7 C atomov",
+    "back": "heptan",
+    "hint": ""
   },
   {
     "number": 8,
-    "front": "Katera kislina je v limoni in papriki?",
-    "back": "Askorbinska kislina (vitamin c)",
-    "hint": "Kisline in baze"
+    "front": "8 C atomov",
+    "back": "oktan",
+    "hint": ""
   },
   {
     "number": 9,
-    "front": "Kateri kislini pripada formula HCOOH?",
-    "back": "Mravljični oziroma metanojski kislini.",
-    "hint": "Kisline in baze"
+    "front": "9 C atomov",
+    "back": "nonan",
+    "hint": ""
   },
   {
     "number": 10,
-    "front": "Kateri kislini pripada formula H₃PO₄?",
-    "back": "Fosforjevi kislini",
-    "hint": "Kisline in baze"
+    "front": "10 C atomov",
+    "back": "dekan",
+    "hint": ""
   },
   {
     "number": 11,
-    "front": "Kateri kislini pripada formula CH₃COOH?",
-    "back": "Ocetni oziroma etanojski kislini.",
-    "hint": "Kisline in baze"
+    "front": "grško 1",
+    "back": "mono",
+    "hint": ""
   },
   {
     "number": 12,
-    "front": "Kateri kislini pripada formula HCl?",
-    "back": "Klorovodikovi kislini.",
-    "hint": "Kisline in baze"
+    "front": "grško 2",
+    "back": "di",
+    "hint": ""
   },
   {
     "number": 13,
-    "front": "Kateri kislini pripada formula H₂SO₄?",
-    "back": "Žveplovi kislini.",
-    "hint": "Kisline in baze"
+    "front": "grško 3",
+    "back": "tri",
+    "hint": ""
   },
   {
     "number": 14,
-    "front": "Katera baza je v barvi za lase?",
-    "back": "Amonijak",
-    "hint": "Kisline in baze"
+    "front": "grško 4",
+    "back": "tetra",
+    "hint": ""
   },
   {
     "number": 15,
-    "front": "Kakšna je kemiska formula za amonijak?",
-    "back": "NH₃",
-    "hint": "Kisline in baze"
+    "front": "grško 5",
+    "back": "penta",
+    "hint": ""
   },
   {
     "number": 16,
-    "front": "Katera baza je v gašenem apnu?",
-    "back": "Kaljcijev hidroksid",
-    "hint": "Kisline in baze"
+    "front": "grško 6",
+    "back": "heksa",
+    "hint": ""
   },
   {
     "number": 17,
-    "front": "Kakšna je kemiska formula za kaljcijev hidroksid?",
-    "back": "Ca(OH)₂",
-    "hint": "Kisline in baze"
+    "front": "grško 7",
+    "back": "hepta",
+    "hint": ""
   },
   {
     "number": 18,
-    "front": "Katera baza je v varikini (čistilo)?",
-    "back": "Natrijev hidroksid",
-    "hint": "Kisline in baze"
+    "front": "grško 8",
+    "back": "okta",
+    "hint": ""
   },
   {
     "number": 19,
-    "front": "Kakšna je kemiska formula za natrijev hidroksid?",
-    "back": "NaOH",
-    "hint": "Kisline in baze"
+    "front": "grško 9",
+    "back": "nona",
+    "hint": ""
   },
   {
     "number": 20,
-    "front": "Kaj merimo s pH lestvico?",
-    "back": "Kako kisla oziroma bazična je neka raztopina snovi.",
-    "hint": "Kisline in baze"
+    "front": "grško 10",
+    "back": "deka",
+    "hint": ""
   },
   {
     "number": 21,
-    "front": "Če je Ph od 0-7 je raztopina?",
-    "back": "Kisla",
-    "hint": "Kisline in baze"
+    "front": "Osnovna formula alkanov",
+    "back": "Cn H2n+2",
+    "hint": ""
   },
   {
     "number": 22,
-    "front": "Če je Ph od 7-14 je raztopina?",
-    "back": "Bazična",
-    "hint": "Kisline in baze"
+    "front": "Alkani, alkeni, alkini",
+    "back": "",
+    "hint": ""
   },
   {
     "number": 23,
-    "front": "Če je Ph enak 7 je raztopina?",
-    "back": "Nevtralna",
-    "hint": "Kisline in baze"
+    "front": "Osnovna formula alkenov",
+    "back": "Cn H2n",
+    "hint": ""
   },
   {
     "number": 24,
-    "front": "Kaj so kisline?",
-    "back": "Kisline so snovi, ki oddajajo vodikove ione = protone",
-    "hint": "Kisline in baze"
+    "front": "Osnovna formula alkinov",
+    "back": "Cn H2n-2",
+    "hint": ""
   },
   {
     "number": 25,
-    "front": "Kaj je oksonijev ion?",
-    "back": "H₃O",
-    "hint": "Kisline in baze"
+    "front": "Kaj je LDPE",
+    "back": "Polietilen nizke gostote",
+    "hint": ""
   },
   {
     "number": 26,
-    "front": "Kaj so baze?",
-    "back": "Baze so snovi, ki sprejemajo vodikove ione = protone",
-    "hint": "Kisline in baze"
+    "front": "Kaj je HDPE",
+    "back": "polietilen visoke gostote",
+    "hint": ""
   },
   {
     "number": 27,
-    "front": "Kaj je OH?",
-    "back": "Hidroksidni ion",
-    "hint": "Kisline in baze"
+    "front": "Kaj je PP",
+    "back": "polipropan",
+    "hint": ""
   },
   {
     "number": 28,
-    "front": "Kaj je H₃O?",
-    "back": "Oksonijev ion",
-    "hint": "Kisline in baze"
+    "front": "Kaj je PVC",
+    "back": "polivinil klorid",
+    "hint": ""
   },
   {
     "number": 29,
-    "front": "Kaj je hidroksidni ion?",
-    "back": "OH",
-    "hint": "Kisline in baze"
+    "front": "Kaj je PET",
+    "back": "Polietilenteraflat",
+    "hint": ""
   },
   {
     "number": 30,
-    "front": "Kaj so indikatorji?",
-    "back": "Indikatorji so barvila, ki sprejemajo barvo v odvisnosti od kislisti oziroma bazičnosti raztopin.",
-    "hint": "Kisline in baze"
+    "front": "Kaj je PS",
+    "back": "polistiren",
+    "hint": ""
+  },
+  {
+    "number": 31,
+    "front": "Kaj je PTFE",
+    "back": "teflon",
+    "hint": ""
+  },
+  {
+    "number": 32,
+    "front": "Kaj je polietilen nizke gostote",
+    "back": "LDPE",
+    "hint": ""
+  },
+  {
+    "number": 33,
+    "front": "Kaj je polietilen visoke gostote",
+    "back": "HDPE",
+    "hint": ""
+  },
+  {
+    "number": 34,
+    "front": "Kaj je polipropan",
+    "back": "PP",
+    "hint": ""
+  },
+  {
+    "number": 35,
+    "front": "Kaj je polivinil klorid",
+    "back": "PVC",
+    "hint": ""
+  },
+  {
+    "number": 36,
+    "front": "Kaj je polietilenteraflat",
+    "back": "PET",
+    "hint": ""
+  },
+  {
+    "number": 37,
+    "front": "Kaj je polistiren",
+    "back": "PS",
+    "hint": ""
+  },
+  {
+    "number": 38,
+    "front": "Kaj je teflon",
+    "back": "PTFE",
+    "hint": ""
   }
 ]
